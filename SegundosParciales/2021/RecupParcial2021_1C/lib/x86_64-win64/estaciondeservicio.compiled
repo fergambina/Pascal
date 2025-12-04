@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Compiler Value="C:\lazarus\fpc\3.2.2\bin\x86_64-win64\fpc.exe" Date="1520657216"/>
+  <Params Value="-MObjFPC -Scghi -O1 -g -gl -l -vewnhibq -FiE:\Recursada\SegundosParciales\2021\RecupParcial2021_1C\lib\x86_64-win64 -FuE:\Recursada\SegundosParciales\2021\RecupParcial2021_1C\ -FUE:\Recursada\SegundosParciales\2021\RecupParcial2021_1C\lib\x86_64-win64\ -FEE:\Recursada\SegundosParciales\2021\RecupParcial2021_1C\ -oE:\Recursada\SegundosParciales\2021\RecupParcial2021_1C\estaciondeservicio.exe estaciondeservicio.lpr"/>
+</CONFIG>

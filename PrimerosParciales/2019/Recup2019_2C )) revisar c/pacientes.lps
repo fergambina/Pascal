@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="pacientes.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="112"/>
+        <CursorPos X="60" Y="133"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="pacientes.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos Y="6"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="7">
+      <Position>
+        <Filename Value="pacientes.lpr"/>
+        <Caret Line="56" Column="12" TopLine="32"/>
+      </Position>
+      <Position>
+        <Filename Value="pacientes.lpr"/>
+        <Caret Line="15" Column="36" TopLine="3"/>
+      </Position>
+      <Position>
+        <Filename Value="pacientes.lpr"/>
+        <Caret Line="14" Column="8" TopLine="11"/>
+      </Position>
+      <Position>
+        <Filename Value="pacientes.lpr"/>
+        <Caret Line="29" Column="24" TopLine="18"/>
+      </Position>
+      <Position>
+        <Filename Value="pacientes.lpr"/>
+        <Caret Line="93" Column="61" TopLine="69"/>
+      </Position>
+      <Position>
+        <Filename Value="pacientes.lpr"/>
+        <Caret Line="92" Column="138" TopLine="71"/>
+      </Position>
+      <Position>
+        <Filename Value="pacientes.lpr"/>
+        <Caret Line="112" Column="61" TopLine="88"/>
+      </Position>
+      <Position>
+        <Filename Value="pacientes.lpr"/>
+        <Caret Line="134" TopLine="110"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

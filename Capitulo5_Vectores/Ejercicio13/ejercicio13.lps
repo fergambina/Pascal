@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="ejercicio13.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="67"/>
+        <CursorPos X="19" Y="78"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="datos.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="6"/>
+        <CursorPos X="28" Y="30"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="7">
+      <Position>
+        <Filename Value="ejercicio13.lpr"/>
+        <Caret Line="108" Column="12" TopLine="85"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio13.lpr"/>
+        <Caret Line="34" Column="3" TopLine="22"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio13.lpr"/>
+        <Caret Line="24" Column="14" TopLine="16"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio13.lpr"/>
+        <Caret Line="36" Column="17" TopLine="28"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio13.lpr"/>
+        <Caret Line="66" Column="38" TopLine="50"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio13.lpr"/>
+        <Caret Line="92" Column="20" TopLine="80"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio13.lpr"/>
+        <Caret Line="121" Column="89" TopLine="101"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio13.lpr"/>
+        <Caret Line="73" Column="58" TopLine="61"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

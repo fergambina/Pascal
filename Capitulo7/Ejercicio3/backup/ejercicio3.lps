@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="ejercicio3.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="10"/>
+        <CursorPos X="56" Y="20"/>
+        <UsageCount Value="23"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="datos.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="9" Y="9"/>
+        <UsageCount Value="23"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\Ejercicio1\ejercicio1.lpr"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="15"/>
+        <CursorPos X="34" Y="39"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="E:\ProgramacionA\Capitulo7Registros\Ej3\plano.lpr"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="57"/>
+        <CursorPos X="12" Y="80"/>
+        <UsageCount Value="10"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="9">
+      <Position>
+        <Filename Value="ejercicio3.lpr"/>
+        <Caret Line="9" Column="35"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio3.lpr"/>
+        <Caret Line="4" Column="16"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio3.lpr"/>
+        <Caret Line="23" Column="13" TopLine="11"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio3.lpr"/>
+        <Caret Line="87" Column="169" TopLine="66"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio3.lpr"/>
+        <Caret Line="74" Column="17" TopLine="55"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio3.lpr"/>
+        <Caret Line="108" Column="161" TopLine="85"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio3.lpr"/>
+        <Caret Line="53" Column="79" TopLine="42"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio3.lpr"/>
+        <Caret Line="150" Column="51" TopLine="127"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio3.lpr"/>
+        <Caret Line="120" Column="29" TopLine="108"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio3.lpr"/>
+        <Caret Line="129" Column="6" TopLine="117"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

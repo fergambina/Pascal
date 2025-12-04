@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="juegodados.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="21"/>
+        <CursorPos X="27" Y="39"/>
+        <UsageCount Value="21"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="juego.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="4" Y="9"/>
+        <UsageCount Value="21"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="12">
+      <Position>
+        <Filename Value="juegodados.lpr"/>
+        <Caret Line="44" Column="124" TopLine="22"/>
+      </Position>
+      <Position>
+        <Filename Value="juegodados.lpr"/>
+        <Caret Line="7" Column="8"/>
+      </Position>
+      <Position>
+        <Filename Value="juegodados.lpr"/>
+        <Caret Line="23" Column="9" TopLine="11"/>
+      </Position>
+      <Position>
+        <Filename Value="juegodados.lpr"/>
+        <Caret Line="14" Column="16" TopLine="5"/>
+      </Position>
+      <Position>
+        <Filename Value="juegodados.lpr"/>
+        <Caret Line="20"/>
+      </Position>
+      <Position>
+        <Filename Value="juegodados.lpr"/>
+        <Caret Line="21"/>
+      </Position>
+      <Position>
+        <Filename Value="juegodados.lpr"/>
+        <Caret Line="22" TopLine="2"/>
+      </Position>
+      <Position>
+        <Filename Value="juegodados.lpr"/>
+        <Caret Line="24" TopLine="4"/>
+      </Position>
+      <Position>
+        <Filename Value="juegodados.lpr"/>
+        <Caret Line="25" TopLine="5"/>
+      </Position>
+      <Position>
+        <Filename Value="juegodados.lpr"/>
+        <Caret Line="39" TopLine="19"/>
+      </Position>
+      <Position>
+        <Filename Value="juegodados.lpr"/>
+        <Caret Line="46" TopLine="30"/>
+      </Position>
+      <Position>
+        <Filename Value="juego.txt"/>
+        <Caret Line="8" Column="4"/>
+      </Position>
+      <Position>
+        <Filename Value="juegodados.lpr"/>
+        <Caret Line="28" Column="17" TopLine="10"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+  <Debugging>
+    <Watches>
+      <Item>
+        <Expression Value="dado1"/>
+      </Item>
+      <Item>
+        <Expression Value="dado2"/>
+      </Item>
+      <Item>
+        <Expression Value="nombre"/>
+      </Item>
+      <Item>
+        <Expression Value="puntaje"/>
+      </Item>
+      <Item>
+        <Expression Value="tirada"/>
+      </Item>
+      <Item>
+        <Expression Value="  contMenorX := 0;
+"/>
+      </Item>
+      <Item>
+        <Expression Value="x"/>
+      </Item>
+    </Watches>
+  </Debugging>
+</CONFIG>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="ejercicio6.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="45"/>
+        <CursorPos X="39" Y="64"/>
+        <UsageCount Value="21"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\Ejercicio5\ejercicio5.lpr"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="15"/>
+        <CursorPos X="6" Y="30"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="E:\ProgramacionA\Capitulo8Recursividad\Ej5\vecrecursivo.lpr"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="54"/>
+        <CursorPos X="17" Y="78"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="E:\ProgramacionA\Capitulo8Recursividad\Ej6\ArregloDesordenadoBinario\arregloordenado.lpr"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="24"/>
+        <CursorPos X="31" Y="48"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="E:\ProgramacionA\Capitulo8Recursividad\Ej7\elementominimo.lpr"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="12" Y="22"/>
+        <UsageCount Value="10"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="2">
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="58" Column="104" TopLine="35"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="84" Column="12" TopLine="60"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="88" Column="126" TopLine="67"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

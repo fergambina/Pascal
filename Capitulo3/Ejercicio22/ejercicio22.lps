@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="ejercicio22.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="46"/>
+        <CursorPos Y="69"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\Users\ferez\Desktop\ProgramacionA\Capitulo3EstructuraIterativa\Ejercicio22\palvocal.lpr"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="8"/>
+        <CursorPos X="27" Y="32"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="datos.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="89"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="9">
+      <Position>
+        <Filename Value="ejercicio22.lpr"/>
+        <Caret Line="66" Column="12" TopLine="2"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio22.lpr"/>
+        <Caret Line="69" Column="23" TopLine="45"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio22.lpr"/>
+        <Caret Line="12" Column="22"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio22.lpr"/>
+        <Caret Line="22" Column="21"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio22.lpr"/>
+        <Caret Line="38" Column="22" TopLine="16"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio22.lpr"/>
+        <Caret Line="7" Column="55"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio22.lpr"/>
+        <Caret Line="49" Column="49" TopLine="40"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio22.lpr"/>
+        <Caret Line="7" Column="39"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio22.lpr"/>
+        <Caret Line="25" Column="16" TopLine="13"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio22.lpr"/>
+        <Caret Line="14" Column="18"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

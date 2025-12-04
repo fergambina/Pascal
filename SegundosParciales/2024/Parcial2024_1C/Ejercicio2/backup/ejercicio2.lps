@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="ejercicio2.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <TopLine Value="88"/>
+        <CursorPos X="25" Y="107"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="numeros.txt"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="3" Y="2"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="3">
+      <Position>
+        <Filename Value="ejercicio2.lpr"/>
+        <Caret Line="79" Column="16" TopLine="60"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio2.lpr"/>
+        <Caret Line="40" Column="18" TopLine="38"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio2.lpr"/>
+        <Caret Line="52" Column="19" TopLine="34"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio2.lpr"/>
+        <Caret Line="93" TopLine="79"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

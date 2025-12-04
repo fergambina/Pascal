@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="ejercicio6.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="34"/>
+        <CursorPos X="39" Y="44"/>
+        <UsageCount Value="23"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="E:\ProgramacionA\Capitulo5Vectores\EJ6(complear)\frase.lpr"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="22" Y="86"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="20">
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="70" Column="92" TopLine="56"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="8" Column="26"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="10" Column="23"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="12" Column="68"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="17" Column="14" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="30" Column="23" TopLine="18"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="48" Column="68" TopLine="37"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="70" Column="92" TopLine="56"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="24" Column="10" TopLine="56"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="67" Column="12" TopLine="55"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="24" Column="42" TopLine="17"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="3" Column="34"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="10" Column="17"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="12" Column="15"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="3" Column="34" TopLine="56"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="10" Column="17"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="20" Column="15"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="22" Column="11" TopLine="11"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="86" Column="87" TopLine="70"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="32" Column="23" TopLine="20"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio6.lpr"/>
+        <Caret Line="35" Column="26" TopLine="24"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

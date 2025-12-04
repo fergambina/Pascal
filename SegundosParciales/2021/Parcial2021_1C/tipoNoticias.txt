@@ -1,0 +1,5 @@
+1 Política
+2 Social
+3 Salud
+4 Policial
+5 Bélica

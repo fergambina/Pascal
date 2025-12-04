@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="actividad.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="105"/>
+        <CursorPos X="10" Y="109"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="6">
+      <Position>
+        <Filename Value="actividad.lpr"/>
+        <Caret Line="90" Column="12" TopLine="67"/>
+      </Position>
+      <Position>
+        <Filename Value="actividad.lpr"/>
+        <Caret Line="44" Column="9" TopLine="30"/>
+      </Position>
+      <Position>
+        <Filename Value="actividad.lpr"/>
+        <Caret Line="72" Column="13" TopLine="60"/>
+      </Position>
+      <Position>
+        <Filename Value="actividad.lpr"/>
+        <Caret Line="86" Column="21" TopLine="67"/>
+      </Position>
+      <Position>
+        <Filename Value="actividad.lpr"/>
+        <Caret Line="88" Column="100" TopLine="67"/>
+      </Position>
+      <Position>
+        <Filename Value="actividad.lpr"/>
+        <Caret Line="126" Column="65" TopLine="105"/>
+      </Position>
+      <Position>
+        <Filename Value="actividad.lpr"/>
+        <Caret Line="123" Column="52" TopLine="105"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="ejercicio10.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="31"/>
+        <CursorPos X="34" Y="54"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="E:\ProgramacionA\Capitulo5Vectores\Ej10-paralelos\ej10vecparalelos.lpr"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="42"/>
+        <CursorPos X="17" Y="57"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="E:\ProgramacionA\Capitulo5Vectores\Ej11(optimizar)\ej11atletas.lpr"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="15"/>
+        <UsageCount Value="10"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="3">
+      <Position>
+        <Filename Value="ejercicio10.lpr"/>
+        <Caret Line="77" Column="12"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio10.lpr"/>
+        <Caret Line="24" Column="45" TopLine="12"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio10.lpr"/>
+        <Caret Line="28" Column="20" TopLine="26"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio10.lpr"/>
+        <Caret Line="71" Column="15" TopLine="47"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

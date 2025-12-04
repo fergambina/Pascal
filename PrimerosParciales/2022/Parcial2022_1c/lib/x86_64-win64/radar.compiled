@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Compiler Value="C:\lazarus\fpc\3.2.2\bin\x86_64-win64\fpc.exe" Date="1520657216"/>
+  <Params Value="-MObjFPC -Scghi -O1 -gw3 -gl -l -vewnhibq -FiE:\Recursada\PrimerosParciales\2022\Parcial2022_1c\lib\x86_64-win64 -FuE:\Recursada\PrimerosParciales\2022\Parcial2022_1c\ -FUE:\Recursada\PrimerosParciales\2022\Parcial2022_1c\lib\x86_64-win64\ -FEE:\Recursada\PrimerosParciales\2022\Parcial2022_1c\ -oE:\Recursada\PrimerosParciales\2022\Parcial2022_1c\radar.exe radar.lpr"/>
+</CONFIG>

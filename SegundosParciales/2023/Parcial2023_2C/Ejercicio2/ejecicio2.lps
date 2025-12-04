@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="ejecicio2.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="39"/>
+        <CursorPos X="27" Y="51"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="numeros.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="2"/>
+        <CursorPos X="2" Y="4"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+      <Unit>
+        <Filename Value="numeros2.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="2" Y="2"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="6">
+      <Position>
+        <Filename Value="ejecicio2.lpr"/>
+        <Caret Line="63" TopLine="55"/>
+      </Position>
+      <Position>
+        <Filename Value="ejecicio2.lpr"/>
+        <Caret Line="28" Column="14" TopLine="21"/>
+      </Position>
+      <Position>
+        <Filename Value="ejecicio2.lpr"/>
+        <Caret Line="35" Column="11" TopLine="24"/>
+      </Position>
+      <Position>
+        <Filename Value="ejecicio2.lpr"/>
+        <Caret Line="36" Column="26" TopLine="25"/>
+      </Position>
+      <Position>
+        <Filename Value="ejecicio2.lpr"/>
+        <Caret Line="41" Column="74" TopLine="30"/>
+      </Position>
+      <Position>
+        <Filename Value="ejecicio2.lpr"/>
+        <Caret Line="46" Column="15" TopLine="35"/>
+      </Position>
+      <Position>
+        <Filename Value="ejecicio2.lpr"/>
+        <Caret Line="52" Column="42" TopLine="41"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="ejercicio1.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="249"/>
+        <CursorPos X="7" Y="252"/>
+        <UsageCount Value="23"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="aeropuertos.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="3"/>
+        <CursorPos X="4" Y="3"/>
+        <UsageCount Value="23"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+      <Unit>
+        <Filename Value="vuelos.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="4"/>
+        <CursorPos X="8" Y="3"/>
+        <UsageCount Value="23"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\Users\ferez\Downloads\Parcial2_Sin_Dia\Parcial2_Sin_Dia\parcial_sindia.lpr"/>
+        <EditorIndex Value="2"/>
+        <TopLine Value="125"/>
+        <CursorPos X="15" Y="147"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="ejercicio1.lpi"/>
+        <EditorIndex Value="1"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="XML"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="24">
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="38" Column="38" TopLine="15"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="21" Column="7" TopLine="9"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="50" Column="36" TopLine="32"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="48" Column="11" TopLine="36"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="53" Column="68" TopLine="43"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="60" Column="48" TopLine="49"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="41" Column="55" TopLine="29"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="51" Column="18" TopLine="39"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="54" Column="81" TopLine="47"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="91" Column="14" TopLine="84"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="164" Column="29" TopLine="140"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="124" Column="51" TopLine="110"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="129" Column="29" TopLine="113"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="132" Column="53" TopLine="112"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="182" Column="25" TopLine="164"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="153" Column="20" TopLine="145"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="164" Column="49" TopLine="145"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="153" Column="36" TopLine="148"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="168" Column="74" TopLine="157"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="155" Column="22" TopLine="139"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="224" Column="16" TopLine="208"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="158" Column="136" TopLine="145"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="160" Column="9" TopLine="150"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="131" Column="35" TopLine="129"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio1.lpr"/>
+        <Caret Line="167" Column="17" TopLine="160"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

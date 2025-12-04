@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="ejercicio5.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="78"/>
+        <CursorPos X="62" Y="102"/>
+        <UsageCount Value="24"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\Capitulo5\Ejercicio1\ejercicio1.lpr"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="83"/>
+        <CursorPos Y="84"/>
+        <UsageCount Value="12"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="E:\ProgramacionA\Capitulo8Recursividad\Ej5\vecrecursivo.lpr"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="44"/>
+        <CursorPos X="50" Y="44"/>
+        <UsageCount Value="10"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="4">
+      <Position>
+        <Filename Value="ejercicio5.lpr"/>
+        <Caret Line="48" Column="63" TopLine="26"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio5.lpr"/>
+        <Caret Line="24" Column="30" TopLine="16"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio5.lpr"/>
+        <Caret Line="57" Column="65" TopLine="36"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio5.lpr"/>
+        <Caret Line="58" Column="25" TopLine="37"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio5.lpr"/>
+        <Caret Line="70" Column="38" TopLine="48"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

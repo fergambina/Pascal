@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="municipalidadlocalidadturistica.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="55"/>
+        <CursorPos X="102" Y="58"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="escalas.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="23" Y="6"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+      <Unit>
+        <Filename Value="turistas.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="2"/>
+        <CursorPos X="22" Y="6"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="4">
+      <Position>
+        <Filename Value="municipalidadlocalidadturistica.lpr"/>
+        <Caret Line="56" Column="55" TopLine="34"/>
+      </Position>
+      <Position>
+        <Filename Value="municipalidadlocalidadturistica.lpr"/>
+        <Caret Line="12" Column="9" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="municipalidadlocalidadturistica.lpr"/>
+        <Caret Line="34" Column="14" TopLine="27"/>
+      </Position>
+      <Position>
+        <Filename Value="municipalidadlocalidadturistica.lpr"/>
+        <Caret Line="44" Column="36" TopLine="34"/>
+      </Position>
+      <Position>
+        <Filename Value="municipalidadlocalidadturistica.lpr"/>
+        <Caret Line="88" Column="60" TopLine="68"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

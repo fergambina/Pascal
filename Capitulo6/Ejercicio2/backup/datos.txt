@@ -1,0 +1,5 @@
+3
+Fernando       9 8 8
+Juan           5 5 5
+Lola           5 10 4
+Lourdes        2.5 3.4 5

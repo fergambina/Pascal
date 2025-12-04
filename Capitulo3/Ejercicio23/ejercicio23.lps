@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="ejercicio23.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="48"/>
+        <CursorPos X="40" Y="46"/>
+        <UsageCount Value="23"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="entrada.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="80"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="None"/>
+      </Unit>
+      <Unit>
+        <Filename Value="E:\ProgramacionA\Capitulo3EstructuraIterativa\Ejercicio23\contrasenas.lpr"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="75"/>
+        <UsageCount Value="10"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="8">
+      <Position>
+        <Filename Value="ejercicio23.lpr"/>
+        <Caret Line="73" Column="12" TopLine="4"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio23.lpr"/>
+        <Caret Line="8" Column="50"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio23.lpr"/>
+        <Caret Line="15" Column="9" TopLine="3"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio23.lpr"/>
+        <Caret Line="39" Column="17" TopLine="25"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio23.lpr"/>
+        <Caret Line="37" Column="17" TopLine="25"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio23.lpr"/>
+        <Caret Line="49" Column="30" TopLine="38"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio23.lpr"/>
+        <Caret Line="51" Column="11" TopLine="40"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio23.lpr"/>
+        <Caret Line="69" Column="12" TopLine="51"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio23.lpr"/>
+        <Caret Line="61" Column="46" TopLine="40"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

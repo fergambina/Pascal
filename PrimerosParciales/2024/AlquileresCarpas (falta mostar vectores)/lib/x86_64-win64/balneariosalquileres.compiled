@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Compiler Value="C:\lazarus\fpc\3.2.2\bin\x86_64-win64\fpc.exe" Date="1488546183"/>
+  <Params Value=" -MObjFPC -Scghi -O1 -g -gl -l -vewnhibq &quot;-FiE:\Recursada\PrimerosParciales\AlquileresCarpas (falta mostar vectores)\lib\x86_64-win64&quot; &quot;-FuE:\Recursada\PrimerosParciales\AlquileresCarpas (falta mostar vectores)\&quot; &quot;-FUE:\Recursada\PrimerosParciales\AlquileresCarpas (falta mostar vectores)\lib\x86_64-win64\&quot; &quot;-FEE:\Recursada\PrimerosParciales\AlquileresCarpas (falta mostar vectores)\&quot; &quot;-oE:\Recursada\PrimerosParciales\AlquileresCarpas (falta mostar vectores)\balneariosalquileres.exe&quot; balneariosalquileres.lpr"/>
+</CONFIG>

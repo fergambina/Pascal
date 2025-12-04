@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Compiler Value="C:\lazarus\fpc\3.2.2\bin\x86_64-win64\fpc.exe" Date="1488546183"/>
+  <Params Value=" -MObjFPC -Scghi -O1 -g -gl -l -vewnhibq -FiE:\Recursada\PrimerosParciales\EjercicioTipoParcial_FOLLETOS\lib\x86_64-win64 -FuE:\Recursada\PrimerosParciales\EjercicioTipoParcial_FOLLETOS\ -FUE:\Recursada\PrimerosParciales\EjercicioTipoParcial_FOLLETOS\lib\x86_64-win64\ -FEE:\Recursada\PrimerosParciales\EjercicioTipoParcial_FOLLETOS\ -oE:\Recursada\PrimerosParciales\EjercicioTipoParcial_FOLLETOS\folletos.exe folletos.lpr"/>
+</CONFIG>

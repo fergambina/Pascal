@@ -1,0 +1,3 @@
+Ejercicio 3) que hacer si hay dos distancias mas cercanas al centro que son iguales? 
+Si quiero devolver las dos debo hacer en un procedure. Despues esta las otras posibilidades
+de devolver la primera o la ultima encontrada.

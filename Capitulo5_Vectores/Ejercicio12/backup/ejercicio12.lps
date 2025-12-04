@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="ejercicio12.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="89"/>
+        <CursorPos X="38" Y="138"/>
+        <UsageCount Value="31"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="datos.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="28" Y="5"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="None"/>
+      </Unit>
+      <Unit>
+        <Filename Value="E:\ProgramacionA\Capitulo5Vectores\Ej12\claves.lpr"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="22"/>
+        <UsageCount Value="9"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\Busqueda\ElElementoBuscadoPuedeNoEstar\elelementopuedeonoestar.lpr"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="25"/>
+        <UsageCount Value="10"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="12">
+      <Position>
+        <Filename Value="ejercicio12.lpr"/>
+        <Caret Line="16" Column="28" TopLine="9"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio12.lpr"/>
+        <Caret Line="7" Column="9"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio12.lpr"/>
+        <Caret Line="12" Column="94"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio12.lpr"/>
+        <Caret Line="22" Column="7" TopLine="10"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio12.lpr"/>
+        <Caret Line="12" Column="61"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio12.lpr"/>
+        <Caret Line="14" Column="28"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio12.lpr"/>
+        <Caret Line="99" Column="16" TopLine="87"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio12.lpr"/>
+        <Caret Line="82" Column="49" TopLine="70"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio12.lpr"/>
+        <Caret Line="92" Column="86" TopLine="80"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio12.lpr"/>
+        <Caret Line="129" Column="10" TopLine="117"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio12.lpr"/>
+        <Caret Line="109" Column="17" TopLine="101"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio12.lpr"/>
+        <Caret Line="111" Column="42" TopLine="100"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio12.lpr"/>
+        <Caret Line="165" Column="77" TopLine="147"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

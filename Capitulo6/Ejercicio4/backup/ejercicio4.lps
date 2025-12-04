@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="ejercicio4.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <CursorPos X="26" Y="15"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="numeros.txt"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="7" Y="4"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="6">
+      <Position>
+        <Filename Value="ejercicio4.lpr"/>
+        <Caret Line="64" Column="15" TopLine="40"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio4.lpr"/>
+        <Caret Line="19" Column="49" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio4.lpr"/>
+        <Caret Line="96" Column="7" TopLine="72"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio4.lpr"/>
+        <Caret Line="57" Column="64" TopLine="45"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio4.lpr"/>
+        <Caret Line="78" Column="41" TopLine="65"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio4.lpr"/>
+        <Caret Line="60" Column="6" TopLine="50"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio4.lpr"/>
+        <Caret Line="66" Column="12" TopLine="57"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

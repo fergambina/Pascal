@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Compiler Value="C:\lazarus\fpc\3.2.2\bin\x86_64-win64\fpc.exe" Date="1488546183"/>
+  <Params Value=" -MObjFPC -Scghi -O1 -g -gl -l -vewnhibq -FiE:\Recursada\Capitulo8\Ejercicio2\lib\x86_64-win64 -FuE:\Recursada\Capitulo8\Ejercicio2\ -FUE:\Recursada\Capitulo8\Ejercicio2\lib\x86_64-win64\ -FEE:\Recursada\Capitulo8\Ejercicio2\ -oE:\Recursada\Capitulo8\Ejercicio2\ejercicio2.exe ejercicio2.lpr"/>
+</CONFIG>

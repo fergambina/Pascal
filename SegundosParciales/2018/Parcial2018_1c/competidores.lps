@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="competidores.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="145"/>
+        <CursorPos X="23" Y="154"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="competidores.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="7" Y="12"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+      <Unit>
+        <Filename Value="E:\ProgramacionA\Segundos Parciales (HXM)\Prog1_2P_2018_1c\project1.lpr"/>
+        <UnitName Value="Project1"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="55"/>
+        <CursorPos X="51" Y="77"/>
+        <UsageCount Value="10"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="11">
+      <Position>
+        <Filename Value="competidores.lpr"/>
+        <Caret Line="60" Column="45" TopLine="62"/>
+      </Position>
+      <Position>
+        <Filename Value="competidores.lpr"/>
+        <Caret Line="17" Column="77" TopLine="6"/>
+      </Position>
+      <Position>
+        <Filename Value="competidores.lpr"/>
+        <Caret Line="82" Column="41" TopLine="63"/>
+      </Position>
+      <Position>
+        <Filename Value="competidores.lpr"/>
+        <Caret Line="85" Column="129" TopLine="68"/>
+      </Position>
+      <Position>
+        <Filename Value="competidores.lpr"/>
+        <Caret Line="82" Column="31" TopLine="68"/>
+      </Position>
+      <Position>
+        <Filename Value="competidores.lpr"/>
+        <Caret Line="96" Column="113" TopLine="82"/>
+      </Position>
+      <Position>
+        <Filename Value="competidores.lpr"/>
+        <Caret Line="127" Column="108" TopLine="107"/>
+      </Position>
+      <Position>
+        <Filename Value="competidores.lpr"/>
+        <Caret Line="113" Column="43" TopLine="95"/>
+      </Position>
+      <Position>
+        <Filename Value="competidores.lpr"/>
+        <Caret Line="134" Column="94" TopLine="130"/>
+      </Position>
+      <Position>
+        <Filename Value="competidores.lpr"/>
+        <Caret Line="170" Column="6" TopLine="150"/>
+      </Position>
+      <Position>
+        <Filename Value="competidores.lpr"/>
+        <Caret Line="153" Column="11" TopLine="139"/>
+      </Position>
+      <Position>
+        <Filename Value="competidores.lpr"/>
+        <Caret Line="152" Column="15" TopLine="136"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

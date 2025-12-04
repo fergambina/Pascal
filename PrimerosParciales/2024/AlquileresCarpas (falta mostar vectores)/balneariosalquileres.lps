@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="163"/>
+        <CursorPos X="28" Y="187"/>
+        <UsageCount Value="23"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="alquileres.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <UsageCount Value="23"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+      <Unit>
+        <Filename Value="E:\ProgramacionA\Capitulo5Vectores\EjFolletos\project1.lpr"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="102"/>
+        <CursorPos X="31" Y="126"/>
+        <UsageCount Value="10"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="20">
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="23" Column="23" TopLine="14"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="67" Column="74" TopLine="19"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="10" Column="14" TopLine="4"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="36" Column="6" TopLine="24"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="61" Column="7" TopLine="48"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="63" Column="11" TopLine="49"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="33" Column="11" TopLine="22"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="67" Column="32" TopLine="51"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="73" TopLine="51"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="71" Column="2" TopLine="53"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="76" Column="11" TopLine="57"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="39" Column="33" TopLine="28"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="79" Column="13" TopLine="66"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="89" Column="3" TopLine="69"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="141" Column="169" TopLine="127"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="106" Column="5" TopLine="85"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="101" Column="20" TopLine="90"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="122" Column="39" TopLine="111"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="78" Column="24" TopLine="57"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="77" Column="42" TopLine="65"/>
+      </Position>
+      <Position>
+        <Filename Value="balneariosalquileres.lpr"/>
+        <Caret Line="151" Column="61" TopLine="140"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

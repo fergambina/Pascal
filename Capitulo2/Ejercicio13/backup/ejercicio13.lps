@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="ejercicio13.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="12"/>
+        <CursorPos X="54" Y="23"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="3">
+      <Position>
+        <Filename Value="ejercicio13.lpr"/>
+        <Caret Line="43" Column="12" TopLine="13"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio13.lpr"/>
+        <Caret Line="10" Column="41"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio13.lpr"/>
+        <Caret Line="9" Column="41" TopLine="2"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio13.lpr"/>
+        <Caret Line="33" Column="48"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="ejercicio9.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="99"/>
+        <CursorPos X="41" Y="101"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="datos.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="4" Y="17"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="4">
+      <Position>
+        <Filename Value="ejercicio9.lpr"/>
+        <Caret Line="13" Column="14" TopLine="4"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio9.lpr"/>
+        <Caret Line="38" Column="34" TopLine="33"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio9.lpr"/>
+        <Caret Line="97" Column="21" TopLine="73"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio9.lpr"/>
+        <Caret Line="74" Column="42" TopLine="62"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio9.lpr"/>
+        <Caret Line="112" Column="14" TopLine="93"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

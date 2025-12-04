@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="correos.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="73"/>
+        <CursorPos X="21" Y="93"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="correos.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="12"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\Recup2024_1C_INTERPRETES\interpretes.lpr"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="141"/>
+        <CursorPos X="29" Y="165"/>
+        <UsageCount Value="10"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="5">
+      <Position>
+        <Filename Value="correos.lpr"/>
+        <Caret Line="60" Column="23" TopLine="36"/>
+      </Position>
+      <Position>
+        <Filename Value="correos.lpr"/>
+        <Caret Line="28" Column="52" TopLine="17"/>
+      </Position>
+      <Position>
+        <Filename Value="correos.lpr"/>
+        <Caret Line="29" Column="28" TopLine="18"/>
+      </Position>
+      <Position>
+        <Filename Value="correos.lpr"/>
+        <Caret Line="33" Column="32" TopLine="18"/>
+      </Position>
+      <Position>
+        <Filename Value="correos.lpr"/>
+        <Caret Line="94" Column="99" TopLine="71"/>
+      </Position>
+      <Position>
+        <Filename Value="correos.lpr"/>
+        <Caret Line="76" Column="36" TopLine="65"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

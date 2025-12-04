@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="tambos.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="80"/>
+        <CursorPos X="5" Y="92"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="tambos.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="16" Y="8"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="5">
+      <Position>
+        <Filename Value="tambos.lpr"/>
+        <Caret Line="48" Column="12" TopLine="25"/>
+      </Position>
+      <Position>
+        <Filename Value="tambos.lpr"/>
+        <Caret Line="28" Column="32" TopLine="16"/>
+      </Position>
+      <Position>
+        <Filename Value="tambos.lpr"/>
+        <Caret Line="73" Column="43" TopLine="49"/>
+      </Position>
+      <Position>
+        <Filename Value="tambos.lpr"/>
+        <Caret Line="51" Column="17" TopLine="41"/>
+      </Position>
+      <Position>
+        <Filename Value="tambos.lpr"/>
+        <Caret Line="56" Column="26" TopLine="44"/>
+      </Position>
+      <Position>
+        <Filename Value="tambos.lpr"/>
+        <Caret Line="120" Column="21" TopLine="96"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

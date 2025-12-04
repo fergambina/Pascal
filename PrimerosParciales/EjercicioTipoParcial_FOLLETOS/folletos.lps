@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="folletos.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="110"/>
+        <CursorPos X="86" Y="128"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="folletos.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="31" Y="4"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="10">
+      <Position>
+        <Filename Value="folletos.lpr"/>
+        <Caret Line="18" Column="36" TopLine="18"/>
+      </Position>
+      <Position>
+        <Filename Value="folletos.lpr"/>
+        <Caret Line="4" Column="11"/>
+      </Position>
+      <Position>
+        <Filename Value="folletos.lpr"/>
+        <Caret Line="14" Column="9" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="folletos.lpr"/>
+        <Caret Line="64" Column="28" TopLine="41"/>
+      </Position>
+      <Position>
+        <Filename Value="folletos.lpr"/>
+        <Caret Line="19" Column="12" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="folletos.lpr"/>
+        <Caret Line="72" Column="3" TopLine="54"/>
+      </Position>
+      <Position>
+        <Filename Value="folletos.lpr"/>
+        <Caret Line="82" Column="36" TopLine="65"/>
+      </Position>
+      <Position>
+        <Filename Value="folletos.lpr"/>
+        <Caret Line="97" Column="30" TopLine="77"/>
+      </Position>
+      <Position>
+        <Filename Value="folletos.lpr"/>
+        <Caret Line="107" Column="41" TopLine="90"/>
+      </Position>
+      <Position>
+        <Filename Value="folletos.lpr"/>
+        <Caret Line="78" Column="6" TopLine="69"/>
+      </Position>
+      <Position>
+        <Filename Value="folletos.lpr"/>
+        <Caret Line="77" Column="22" TopLine="70"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

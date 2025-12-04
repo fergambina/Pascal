@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="ejercicio15.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="125"/>
+        <CursorPos X="18" Y="137"/>
+        <UsageCount Value="21"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="datos.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="16"/>
+        <CursorPos X="3" Y="40"/>
+        <UsageCount Value="21"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+      <Unit>
+        <Filename Value="../Ejercicio6/ejercicio6.lpr"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="../Busqueda/ElElementoBuscadoPuedeNoEstar/elelementopuedeonoestar.lpr"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="32" Y="20"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="../../../ProgramacionA/Capitulo5Vectores/Ej15(faltAORDENAR)/toneladas.lpr"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="128"/>
+        <CursorPos X="40" Y="152"/>
+        <UsageCount Value="10"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="6">
+      <Position>
+        <Filename Value="ejercicio15.lpr"/>
+        <Caret Line="174" Column="3" TopLine="150"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio15.lpr"/>
+        <Caret Line="98" Column="130" TopLine="86"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio15.lpr"/>
+        <Caret Line="103" Column="95" TopLine="91"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio15.lpr"/>
+        <Caret Line="123" Column="25" TopLine="111"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio15.lpr"/>
+        <Caret Line="147" Column="5" TopLine="135"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio15.lpr"/>
+        <Caret Line="169" Column="14" TopLine="164"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio15.lpr"/>
+        <Caret Line="209" Column="23" TopLine="185"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="ejercicio15lpr.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="ejercicio15"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="59"/>
+        <CursorPos X="11" Y="88"/>
+        <UsageCount Value="21"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="../Ejercicio6/ejercicio6.lpr"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="datos.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="3" Y="4"/>
+        <UsageCount Value="21"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="None"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="7">
+      <Position>
+        <Filename Value="ejercicio15lpr.lpr"/>
+        <Caret Line="93" Column="12" TopLine="8"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio15lpr.lpr"/>
+        <Caret Line="29" Column="78" TopLine="9"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio15lpr.lpr"/>
+        <Caret Line="45" Column="64" TopLine="25"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio15lpr.lpr"/>
+        <Caret Line="60" Column="6" TopLine="40"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio15lpr.lpr"/>
+        <Caret Line="61" Column="65" TopLine="45"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio15lpr.lpr"/>
+        <Caret Line="60" Column="16" TopLine="51"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio15lpr.lpr"/>
+        <Caret Line="84" Column="11" TopLine="51"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio15lpr.lpr"/>
+        <Caret Line="89" Column="18" TopLine="59"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

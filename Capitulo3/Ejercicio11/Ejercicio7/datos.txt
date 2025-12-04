@@ -1,0 +1,4 @@
+Fernando       10 8 8
+Ana            4 4 4
+Roberto        5 5 5
+Lucas          1 2 2

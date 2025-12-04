@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="interpretes.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="50"/>
+        <CursorPos X="29" Y="72"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interpretes.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="17" Y="6"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="10">
+      <Position>
+        <Filename Value="interpretes.lpr"/>
+        <Caret Line="57" Column="15"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretes.lpr"/>
+        <Caret Line="18" Column="4" TopLine="16"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretes.lpr"/>
+        <Caret Line="28" Column="19" TopLine="16"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretes.lpr"/>
+        <Caret Line="12" Column="12"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretes.lpr"/>
+        <Caret Line="68" Column="77" TopLine="46"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretes.lpr"/>
+        <Caret Line="131" Column="25" TopLine="107"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretes.lpr"/>
+        <Caret Line="160" Column="79" TopLine="138"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretes.lpr"/>
+        <Caret Line="126" Column="16" TopLine="114"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretes.lpr"/>
+        <Caret Line="123" Column="71" TopLine="114"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretes.lpr"/>
+        <Caret Line="133" Column="19" TopLine="126"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretes.lpr"/>
+        <Caret Line="131" TopLine="107"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

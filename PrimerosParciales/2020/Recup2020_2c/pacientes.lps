@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="pacientes.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="23"/>
+        <CursorPos X="43" Y="47"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="hisopados.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="2"/>
+        <CursorPos X="18" Y="12"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\Parcial2024_2C\taxis.lpr"/>
+        <EditorIndex Value="3"/>
+        <TopLine Value="57"/>
+        <CursorPos X="35" Y="80"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\Capitulo5\Busqueda\ElElementoEsta\elelementoesta.lpr"/>
+        <EditorIndex Value="1"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="6">
+      <Position>
+        <Filename Value="pacientes.lpr"/>
+        <Caret Line="74" TopLine="52"/>
+      </Position>
+      <Position>
+        <Filename Value="pacientes.lpr"/>
+        <Caret Line="29" Column="23" TopLine="20"/>
+      </Position>
+      <Position>
+        <Filename Value="pacientes.lpr"/>
+        <Caret Line="11" Column="54" TopLine="5"/>
+      </Position>
+      <Position>
+        <Filename Value="pacientes.lpr"/>
+        <Caret Line="29" Column="37" TopLine="18"/>
+      </Position>
+      <Position>
+        <Filename Value="pacientes.lpr"/>
+        <Caret Line="35" Column="22" TopLine="23"/>
+      </Position>
+      <Position>
+        <Filename Value="pacientes.lpr"/>
+        <Caret Line="116" Column="12" TopLine="94"/>
+      </Position>
+      <Position>
+        <Filename Value="pacientes.lpr"/>
+        <Caret Line="115" Column="13" TopLine="96"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

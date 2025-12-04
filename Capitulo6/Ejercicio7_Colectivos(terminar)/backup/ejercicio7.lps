@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="ejercicio7.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <TopLine Value="122"/>
+        <CursorPos X="29" Y="131"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="datos.txt"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="11" Y="8"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+      <Unit>
+        <Filename Value="E:\ProgramacionA\Capitulo6Matrices\Ej7\ej7.lpr"/>
+        <EditorIndex Value="2"/>
+        <TopLine Value="119"/>
+        <CursorPos X="20" Y="143"/>
+        <UsageCount Value="11"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="15">
+      <Position>
+        <Filename Value="ejercicio7.lpr"/>
+        <Caret Line="56" Column="15" TopLine="34"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio7.lpr"/>
+        <Caret Line="7" Column="5"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio7.lpr"/>
+        <Caret Line="72" Column="25" TopLine="48"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio7.lpr"/>
+        <Caret Line="73" Column="17" TopLine="73"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio7.lpr"/>
+        <Caret Line="68" Column="34" TopLine="56"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio7.lpr"/>
+        <Caret Line="78" Column="36" TopLine="56"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio7.lpr"/>
+        <Caret Line="71" Column="63" TopLine="59"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio7.lpr"/>
+        <Caret Line="8" Column="34"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio7.lpr"/>
+        <Caret Line="74" Column="27" TopLine="68"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio7.lpr"/>
+        <Caret Line="80" Column="27" TopLine="69"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio7.lpr"/>
+        <Caret Line="75" Column="15" TopLine="69"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio7.lpr"/>
+        <Caret Line="101" Column="39" TopLine="80"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio7.lpr"/>
+        <Caret Line="106" Column="69" TopLine="85"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio7.lpr"/>
+        <Caret Line="71" Column="42" TopLine="58"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio7.lpr"/>
+        <Caret Line="163" Column="64" TopLine="139"/>
+      </Position>
+      <Position>
+        <Filename Value="ejercicio7.lpr"/>
+        <Caret Line="131" Column="75" TopLine="118"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

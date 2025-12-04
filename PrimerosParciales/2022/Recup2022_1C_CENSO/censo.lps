@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="censo.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="102"/>
+        <CursorPos X="27" Y="122"/>
+        <UsageCount Value="39"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="censo.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="2"/>
+        <CursorPos X="14" Y="3"/>
+        <UsageCount Value="39"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+      <Unit>
+        <Filename Value="provincias.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="24" Y="8"/>
+        <UsageCount Value="39"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="29">
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="131" Column="62" TopLine="119"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="136" Column="25" TopLine="124"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="157" Column="38" TopLine="147"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="152" Column="50" TopLine="135"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="183" Column="45" TopLine="169"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="166" Column="20" TopLine="151"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="185" Column="10" TopLine="170"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="167" Column="18" TopLine="158"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="188" Column="86" TopLine="171"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="126" Column="60" TopLine="114"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="68" Column="30" TopLine="68"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="106" Column="46" TopLine="92"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="95" Column="119" TopLine="84"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="127" Column="6" TopLine="110"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="152" Column="31" TopLine="135"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="168" Column="146" TopLine="155"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="86" Column="118" TopLine="85"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="99" Column="50" TopLine="89"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="132" Column="43" TopLine="120"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="142" Column="5" TopLine="132"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="144" Column="92" TopLine="133"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="156" Column="19" TopLine="146"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="167" Column="73" TopLine="154"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="163" Column="82" TopLine="152"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="173" Column="130" TopLine="156"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.txt"/>
+        <Caret Line="3" Column="14"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="129" Column="46" TopLine="123"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="141" Column="57" TopLine="124"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="85" Column="31" TopLine="63"/>
+      </Position>
+      <Position>
+        <Filename Value="censo.lpr"/>
+        <Caret Line="141" Column="60" TopLine="125"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>
